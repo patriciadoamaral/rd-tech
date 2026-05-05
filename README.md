@@ -1,6 +1,10 @@
+
+
 # Teste Técnico - Recomendador de Produtos RD Station
 
 Este projeto é parte do teste técnico para a vaga de desenvolvedor front-end na RD Station. A aplicação consiste em um front-end React e um backend simulado com `json-server`, e foi adaptada para suportar recomendação de produtos com base nas preferências do usuário.
+
+https://github.com/user-attachments/assets/573b8152-eb03-431e-a06f-23182386cc95
 
 ## O que foi implementado
 
